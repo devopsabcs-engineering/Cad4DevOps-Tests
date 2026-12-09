@@ -1,12 +1,12 @@
 {
   "source": "Cad4DevOps-Cad4DevOps",
   "workflow": "test-sarif-export-fix.yml",
-  "run_id": "48190230256",
-  "run_number": "1114",
-  "commit": "fe48e9ea4b675c3badfcfc26e2d7adade6459572",
-  "branch": "1930/merge",
-  "exported_at": "2026-12-09T00:10:57Z",
-  "assessment_id": "1aec385c-855b-4ae1-b840-9affc11bdc51",
+  "run_id": "48195690702",
+  "run_number": "1115",
+  "commit": "9c3a20539a8b972ecd4a796528cc5d159b3238fc",
+  "branch": "1931/merge",
+  "exported_at": "2026-12-09T00:52:54Z",
+  "assessment_id": "3b3d0c3f-0c01-4ec0-8794-e5f68e65214a",
   "file_size_kb": "1922",
   "cleanup_script_used": false,
   "sarif_source": "api-export"
